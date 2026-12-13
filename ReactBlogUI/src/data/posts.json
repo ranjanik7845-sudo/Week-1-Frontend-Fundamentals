@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": 1,
+    "title": "A Meal Can Change a Life",
+    "description": "Millions of people struggle to find their next meal. Discover how food donation and community kitchens can bring hope to families in need.",
+    "category": "Food Donation",
+    "author": "Riya Sharma",
+    "date": "2026-12-05",
+    "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 2,
+    "title": "Every Child Deserves to Learn",
+    "description": "Education opens doors to a brighter future. Explore the importance of supporting children who lack access to quality education.",
+    "category": "Education Support",
+    "author": "Arun Kumar",
+    "date": "2026-12-07",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 3,
+    "title": "Caring for Those Who Cared for Us",
+    "description": "Senior citizens deserve love, respect and support. Learn how small acts of care can make their lives happier.",
+    "category": "Elderly Care",
+    "author": "Meera Raj",
+    "date": "2026-12-08",
+    "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800",
+    "readTime": "3 min read"
+  },
+  {
+    "id": 4,
+    "title": "Be a Voice for the Voiceless",
+    "description": "Stray animals need protection, food and affection. Discover simple ways to support animal welfare in your community.",
+    "category": "Animal Welfare",
+    "author": "Karthik S",
+    "date": "2026-12-09",
+    "image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=800",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 5,
+    "title": "The Joy of Giving What We Have",
+    "description": "Unused clothes can become someone's greatest necessity. Learn how responsible clothing donations help families.",
+    "category": "Clothes Donation",
+    "author": "Priya N",
+    "date": "2026-12-10",
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800",
+    "readTime": "3 min read"
+  },
+  {
+    "id": 6,
+    "title": "Together for a Cleaner Community",
+    "description": "A clean neighborhood begins with responsible citizens. Explore how community participation can create healthier surroundings.",
+    "category": "Community Service",
+    "author": "Vijay Anand",
+    "date": "2026-12-11",
+    "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800",
+    "readTime": "5 min read"
+  }
+]
